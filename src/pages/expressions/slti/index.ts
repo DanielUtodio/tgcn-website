@@ -1,6 +1,6 @@
-export { default as SLTIHero } from '../slti/components/SLTIHero';
-export { default as SLTIMissionVision } from '../slti/components/SLTIMissionAndVision';
-export { default as SLTICoreValues } from '../slti/components/SLTICoreValues';
-export { default as SLTIWhoWeServe } from '../slti/components/SLTIWhoWeServe';
-export { default as SLTIPrograms } from './components/SLTIprograms';
-export { default as SLTITestimonials } from '../slti/components/SLTITestimonials';
+export { default as SLTIHero } from './components/SLTIHero';
+export { default as SLTIMissionVision } from './components/SLTIMissionAndVision';
+export { default as SLTICoreValues } from './components/SLTICoreValues';
+export { default as SLTIWhoWeServe } from './components/SLTIWhoWeServe';
+export { default as SLTIPrograms } from './components/SLTIPrograms.tsx';
+export { default as SLTITestimonials } from './components/SLTITestimonials'
